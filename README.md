@@ -18,11 +18,6 @@ To deploy this project run
 
 started the development server and visit localhost:3000.
 
-## Demo
-
-Link: [DEMO](https://python.jsdhami.com.np/)
-
-
 ## License
 
 [MIT](https://choosealicense.com/licenses/mit/)
